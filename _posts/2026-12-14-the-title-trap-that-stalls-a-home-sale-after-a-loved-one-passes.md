@@ -12,7 +12,7 @@ enclosure_type: video/mp4
 enclosure_time:
 use_youtube_image: true
 youtube_alternate_image: /uploads/selling-a-home-after-a-loved-one-passes-2.jpg
-youtube_code: Xwezx-whLLA
+youtube_code: EjtPkYq56pI
 ---
 {% include youtube.html %}
 
