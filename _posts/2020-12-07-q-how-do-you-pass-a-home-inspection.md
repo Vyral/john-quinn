@@ -23,4 +23,4 @@ First, **check to see if you have any rotten wood** that needs to be taken care 
 
 Also, is your roof brand-new or is it a bit older? **Most people can tell if your roof is old**, so you might consider getting it updated or replaced.
 
-If you’d like a complete list of things that will come up during a home inspection that will help you prep your house for the market and pass your home inspection, reach out and give me a call or visit [www.TheJohnQuinnTeam.com](http://www.thejohnquinnteam.com){: target="_blank" rel="noopener"}. We’ll be glad to help.
+If you’d like a complete list of things that will come up during a home inspection that will help you prep your house for the market and pass your home inspection, reach out and give me a call or visit [www.JohnQuinnRealEstate.com](https://www.johnquinnrealestate.com){: target="_blank" rel="noopener"}. We’ll be glad to help.

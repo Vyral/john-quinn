@@ -3,7 +3,7 @@ layout: post
 title: What Experts Are Forecasting for the 2027 Housing Market
 date: 2026-11-10T05:00:00Z
 tags:
-excerpt: he major forecasts for next year are in, and the real story is calmer,
+excerpt: The major forecasts for next year are in, and the real story is calmer,
   and a lot more useful, than the headlines you’ve been hearing.
 enclosure:
 pullquote: Nobody credible is predicting a crash, or a return to the low rates
